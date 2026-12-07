@@ -12,11 +12,13 @@
   coauthor-list:
     - GermainP
     - PezziD
-  pagecount: 51pp
-  url: "https://arxiv.org/abs/2508.05573"
-  identifier: "arXiv:2508.05573"
-  year: 2025
-  note: "accepted in Ars Inveniendi Analytica"
+  pagecount: 49pp
+  url: "https://ars-ojs-utexas.tdl.org/ars/article/view/56"
+  identifier: "doi:10.15781/fwja8790"
+  year: 2026
+  volumenumber: 6
+  journal: "Ars Inveniendi Anal."
+  publisher: "University of Texas at Austin. Department of Mathematics"
 
 - project: Expander estimates for cubes
   id: eec
@@ -29,7 +31,6 @@
   note: "<a itemprop='archivedAt' href='https://arxiv.org/abs/2409.16795'>fulltext</a>"
   journal: "J. Eur. Math. Soc."
   publisher: "European Mathematical Society"
-  pagecount: 39pp
 
 - project: A two dimensional version of the delta symbol method
   id: tdvdsm
