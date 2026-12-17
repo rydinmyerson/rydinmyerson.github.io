@@ -7,6 +7,13 @@
   identifier: "Slides"
   note: "in preparation; see also <a itemprop='subjectOf' href='https://youtube.com/playlist?list=PLul8LCT3AJqSJ5QvmtlONFC4rBNzmzMXq'>my HCM lectures</a> and their <a itemprop='subjectOf' href='https://wrap.warwick.ac.uk/165983/'>more detailled slides</a>"
 
+- project: Almost-prime points on projective varieties, and other works
+  id: apppv
+  url: "https://arxiv.org/abs/2612.25457"
+  pagecount: 67pp
+  identifier: "arXiv:2612.25457"
+  year: 2026
+
 - project: Bounds for spectral projectors on the three-dimensional torus
   id: bsp3dt
   coauthor-list:
